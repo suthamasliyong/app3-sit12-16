@@ -135,21 +135,24 @@ class _Calculate2PageState extends State<Calculate2Page> {
               controller: diagonalController1,
               decoration: InputDecoration(
                   label: Text("เส้นทแยง 1"),
-                  icon: Icon(Icons.add_outlined,color: Colors.purple,)
+                  icon: Icon(Icons.numbers_rounded,color: Colors.purple,)
               ),
             ),
             TextField(
               controller: diagonalController2,
               decoration: InputDecoration(
                   label: Text("เส้นทแยง 2"),
-                  icon: Icon(Icons.add_outlined,color: Colors.purple,)
+                  icon: Icon(Icons.numbers_rounded,color: Colors.purple,)
               ),
             ),
             ElevatedButton(
                 onPressed: calculate,
                 child:Text("คำนวณ")
             ),
-            Text("พื้นที่ = $area ตร.หน่วย"),
+            SizedBox(height: 26,),
+            Text("พื้นที่ขนมเปียกปูน = $area ตร.หน่วย",
+            style: TextStyle(fontSize: 20)),
+            SizedBox(height: 26,),
             ElevatedButton(
               onPressed:() {
                 Navigator.pop(context);
